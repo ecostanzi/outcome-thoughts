@@ -1,6 +1,7 @@
 package eu.simpl.playground.outcomelab;
 
-import eu.europa.ec.simpl.securityattributesprovider.services.ErrorOutput;import java.util.NoSuchElementException;
+
+import java.util.NoSuchElementException;
 
 interface Outcome<S, E extends ErrorOutput> {
     boolean isSuccess();

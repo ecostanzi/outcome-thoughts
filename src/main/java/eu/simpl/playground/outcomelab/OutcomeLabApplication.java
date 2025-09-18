@@ -3,8 +3,6 @@ package eu.simpl.playground.outcomelab;
 import eu.simpl.playground.outcomelab.ExampleService.UpdateKo;
 import eu.simpl.playground.outcomelab.ExampleService.UpdateKo.IdentityAttributeNotFound;
 import eu.simpl.playground.outcomelab.ExampleService.UpdateOk;
-import org.springframework.boot.SpringApplication;
-import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 public class OutcomeLabApplication {
 

@@ -1,6 +1,5 @@
 package eu.simpl.playground.outcomelab;
 
-import eu.europa.ec.simpl.securityattributesprovider.services.ErrorOutput;
 import eu.simpl.playground.outcomelab.ExampleService.UpdateKo.IdentityAttributeNotFound;
 import java.util.UUID;
 
